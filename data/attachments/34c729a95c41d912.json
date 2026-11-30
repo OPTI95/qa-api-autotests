@@ -1,0 +1,99 @@
+[
+  {
+    "id": 165,
+    "category": {
+      "id": 257,
+      "name": "tag7"
+    },
+    "name": "Healthy",
+    "photoUrls": [],
+    "tags": [
+      {
+        "id": 2,
+        "name": "swagger-codegen-python-pet-tag"
+      },
+      {
+        "id": 2,
+        "name": "tag7"
+      },
+      {
+        "id": 1796056231
+      }
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 9727313,
+    "category": {
+      "id": 26989837,
+      "name": "incididunt est non"
+    },
+    "name": "doggy",
+    "photoUrls": [
+      "dolor veniam",
+      "eiusmod dolore in aliqua"
+    ],
+    "tags": [
+      {
+        "id": -90210856,
+        "name": "sit sint"
+      },
+      {
+        "id": -88981588,
+        "name": "non velit anim sint"
+      }
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 12345,
+    "category": {
+      "id": 0,
+      "name": "Tuto-Karate2"
+    },
+    "name": "doggie",
+    "photoUrls": [
+      "string"
+    ],
+    "tags": [
+      {
+        "id": 0,
+        "name": "string"
+      }
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 357785,
+    "category": {
+      "id": 7,
+      "name": "Amphibians"
+    },
+    "name": "UpdaterUpdated",
+    "photoUrls": [],
+    "tags": [
+      {
+        "id": 7,
+        "name": "tag7"
+      }
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 9223372016900021688,
+    "category": {
+      "id": 0
+    },
+    "name": "hello kity",
+    "photoUrls": [],
+    "tags": [],
+    "status": "pending"
+  },
+  {
+    "id": 9223372016900021887,
+    "name": "doggie",
+    "photoUrls": [],
+    "tags": [],
+    "status": "pending"
+  }
+]
