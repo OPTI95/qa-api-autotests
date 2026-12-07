@@ -1,0 +1,63 @@
+[
+  {
+    "id": 9223372016900018736,
+    "name": "doggie",
+    "photoUrls": [],
+    "tags": [],
+    "status": "pending"
+  },
+  {
+    "id": 478345,
+    "category": {
+      "id": 1,
+      "name": "Dogs"
+    },
+    "name": "UpdatedWorkflowDog-478345",
+    "photoUrls": [
+      "https://example.com/photo1.jpg"
+    ],
+    "tags": [
+      {
+        "id": 1,
+        "name": "test-tag"
+      }
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 238519,
+    "category": {
+      "id": 1,
+      "name": "Dogs"
+    },
+    "name": "UpdatedWorkflowDog-238519",
+    "photoUrls": [
+      "https://example.com/photo1.jpg"
+    ],
+    "tags": [
+      {
+        "id": 1,
+        "name": "test-tag"
+      }
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 480473,
+    "category": {
+      "id": 1,
+      "name": "Dogs"
+    },
+    "name": "UpdatedWorkflowDog-480473",
+    "photoUrls": [
+      "https://example.com/photo1.jpg"
+    ],
+    "tags": [
+      {
+        "id": 1,
+        "name": "test-tag"
+      }
+    ],
+    "status": "pending"
+  }
+]
